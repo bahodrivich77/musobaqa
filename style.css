@@ -1,0 +1,227 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    width: 1440px;
+    height: 2158px;
+    margin: 0 auto;
+}
+
+.container {
+    width: 1125px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.header ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    color: #2e2c2c;
+    font-size: 18px;
+}
+
+.header-icons {
+    display: flex;
+    gap: 20px;
+
+}
+
+.main {
+    box-shadow: 0 0 10px rgba(56, 55, 55, 0.267);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+}
+
+.hero {
+    padding: 100px 0;
+
+}
+
+.heh {
+    width: 1125px;
+    height: 500px;
+    margin: 0 auto;
+}
+
+
+
+.pnnn {
+    width: 562.97px;
+    height: 361.61px;
+}
+
+h1 {
+    font-size: 48px;
+    line-height: 135%;
+}
+
+p {
+    font-size: 20px;
+    line-height: 150%;
+}
+
+.Read {
+    padding: 12px 32px;
+    border-radius: 4px;
+    background-color: rgba(243, 4, 4, 0.979);
+    color: white;
+    font-size: 20px;
+    border: none;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}   
+
+.butto {
+    padding: 12px 32px;
+    border-radius: 4px;
+    background-color: rgba(243, 4, 4, 0.979);
+    color: white;
+    font-size: 18px;
+    border: none;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+   
+}   
+
+.Making {
+    padding: 10px 0;
+}
+
+h1 span {
+    color: #EE4248;
+
+}
+
+.Managed {
+    margin: 20px 0;
+}
+
+.noon {
+    width: 1440px;
+    height: 500px;
+    margin: 0 auto;
+}
+
+
+
+
+.about {
+    display: flex;
+    gap: 80px;
+    padding: 0;
+
+
+}
+
+.sere {
+width: 1125px ;
+height: 500px;
+margin: 0 auto  ;
+}
+
+.about-wrapper {
+
+    background-color: aliceblue;
+    width: 1440px;
+    height: 500px;
+    margin: 0 a uto;
+}
+
+
+h2 {
+    font-size: 32px;
+}
+
+
+h2 span {
+    color: #EE4248;
+}
+
+.spasss {
+    display: flex;
+    margin: 40px auto;
+    text-align: center;
+}
+
+
+
+.product h1 {
+    display: flex;
+    margin: 40px auto;
+
+}
+
+.clom {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap
+}
+
+footer {
+    background-color: #fff;
+    width: 1125px;
+    height: 188px;
+    margin: 40px auto;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+
+}
+
+.footer-chap,
+.footer-ong {
+    flex: 1;
+}
+
+.logo {
+    max-width: 80px;
+    margin-bottom: 10px;
+}
+
+.footer-chap h4,
+.footer-  h4 {
+    margin-bottom: 10px;
+}
+
+.footer-chap p,
+.footer-ong p {
+    margin: 3px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.copyright {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-color: #e53935;
+    color: #fff;
+    padding: 10px;
+    font-size: 14px;
+    width: 1440px;
+    height: 64px;
+}
